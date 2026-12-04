@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+  <responseDate>2026-12-04T17:46:14Z</responseDate>
+  <request verb="ListRecords" metadataPrefix="oai_dc">https://ais-dev-ph5o3bhnjbtbxlhaugat3d-108090355881.europe-west2.run.app/oai</request>
+  <ListRecords>
+    <record>
+      <header>
+        <identifier>oai:repository.example.org:10.21428/7bb35c8e.27a228b5</identifier>
+        <datestamp>2026-07-19</datestamp>
+        <setSpec>open_access</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/"
+                   xmlns:dc="http://purl.org/dc/elements/1.1/"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:title>Not a Stroke: Reversible Contrast-Induced Encephalopathy Presenting with Acute Aphasia</dc:title>
+          <dc:creator>AKPINAR, Ahsen Özge</dc:creator>
+          <dc:creator>NART, Ata Yağız</dc:creator>
+          <dc:creator>DURSUN, Mustafa Furkan</dc:creator>
+          <dc:subject>Contrast-induced encephalopathy</dc:subject>
+          <dc:subject>acute aphasia</dc:subject>
+          <dc:subject>splenium of the corpus callosum</dc:subject>
+          <dc:subject>CLOCCs</dc:subject>
+          <dc:subject>stroke mimic</dc:subject>
+          <dc:description>Contrast-induced encephalopathy (CIE) is a rare but dramatic complication of coronary angiography that can mimic acute ischemic stroke. Differentiating CIE from cerebrovascular accidents is critical to avoid inappropriate thrombolytic therapy and potential catastrophic hemorrhage. We present a case of a 69-year-old male with a history of hypertension and diabetes who underwent elective coronary angiography. Following the administration of Iohexol (Omnipaque™), the patient developed acute onset fluent aphasia (Wernicke-type) and confusion immediately after the procedure. Urgent cranial Computed Tomography (CT) ruled out hemorrhage but revealed no acute infarction. Diffusion-Weighted Magnetic Resonance Imaging (DWI-MRI) demonstrated a focal hyperintensity restricted to the splenium of the corpus callosum (SCC), a finding consistent with cytotoxic lesions of the corpus callosum (CLOCCs). In conclusion, CIE should be considered in the differential diagnosis of patients presenting with new-onset neurological deficits immediately after contrast administration, even with modern non-ionic agents. The recognition of reversible splenial lesions on MRI is a key diagnostic feature that allows for the avoidance of unnecessary thrombolysis and ensures appropriate conservative management.</dc:description>
+          <dc:publisher>Fizyoloji Medical Journal</dc:publisher>
+          <dc:date>2026-07-19</dc:date>
+          <dc:type>Case Report</dc:type>
+          <dc:format>application/pdf</dc:format>
+          <dc:identifier>https://doi.org/10.21428/7bb35c8e.27a228b5</dc:identifier>
+          <dc:identifier>https://assets.pubpub.org/c7bb35c8e-cebe-41db-8c73-3cd10999c6a8/p27a228b5-ca0e-421f-90c2-86e3e15a64f4/udf18d973-a4c8-42d9-8eee-0d796860693b/V2-I2-0001-0005_Akpinar_Ahsen_Ozge-61784443381820.pdf</dc:identifier>
+          <dc:identifier>https://www.fizyoloji.net/pub/58glhktx/</dc:identifier>
+          <dc:source>Fizyoloji Medical Journal, Vol. 2, No. 2, pp. 1-5, eISSN 3108-396X</dc:source>
+          <dc:language>en</dc:language>
+          <dc:rights>Creative Commons Attribution 4.0 International (CC BY 4.0)</dc:rights>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:repository.example.org:10.21428/7bb35c8e.1796cf9b</identifier>
+        <datestamp>2026-07-19</datestamp>
+        <setSpec>open_access</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/"
+                   xmlns:dc="http://purl.org/dc/elements/1.1/"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:title>Transcriptional Activation Mechanisms of Wilms Tumor 1 (WT1): Induction of B-Cell Lymphoma 2 (Bcl-2) and Its Role in Wilms Tumor Biology</dc:title>
+          <dc:creator>UGURLU, Deniz</dc:creator>
+          <dc:subject>WT1</dc:subject>
+          <dc:subject>Bcl-2</dc:subject>
+          <dc:subject>Wilms tumor</dc:subject>
+          <dc:subject>apoptosis</dc:subject>
+          <dc:subject>transcriptional regulation</dc:subject>
+          <dc:description>Wilms tumor is one of the most common renal malignancies of childhood and originates from disrupted interactions between the metanephric mesenchyme and the ureteric bud during embryonic development. The Wilms Tumor 1 (WT1) gene plays a central role in the molecular pathogenesis of this tumor. Although WT1 was initially defined as a tumor suppressor gene, studies conducted in recent years have demonstrated that, in specific cellular contexts, it may also have anti-apoptotic effects and support cell survival. In particular, WT1-mediated regulation of members of the B-cell lymphoma 2 (Bcl-2) family has been associated with suppression of apoptotic responses in Wilms tumor cells and the development of resistance to chemotherapy. This review focuses on the WT1–Bcl-2 axis and examines the functional differences among WT1 isoforms and epigenetic regulatory mechanisms based on current experimental and clinical data. A better understanding of the WT1–Bcl-2 pathway offers significant potential to contribute to the identification of prognostic biomarkers and the development of targeted therapeutic strategies. Future studies are expected to further clarify the relationship between this axis, tumor subtypes, and clinical responses.</dc:description>
+          <dc:publisher>Fizyoloji Medical Journal</dc:publisher>
+          <dc:date>2026-07-19</dc:date>
+          <dc:type>Review</dc:type>
+          <dc:format>application/pdf</dc:format>
+          <dc:identifier>https://doi.org/10.21428/7bb35c8e.1796cf9b</dc:identifier>
+          <dc:identifier>https://assets.pubpub.org/c7bb35c8e-cebe-41db-8c73-3cd10999c6a8/p1796cf9b-2cd6-4c00-9bbe-4bdb56ef4938/udf18d973-a4c8-42d9-8eee-0d796860693b/V2-I2-0006-0020_Ugurlu_Deniz-01784443279432.pdf</dc:identifier>
+          <dc:identifier>https://www.fizyoloji.net/pub/geq8tnai/</dc:identifier>
+          <dc:source>Fizyoloji Medical Journal, Vol. 2, No. 2, pp. 6-20, eISSN 3108-396X</dc:source>
+          <dc:language>en</dc:language>
+          <dc:rights>Creative Commons Attribution 4.0 International (CC BY 4.0)</dc:rights>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:repository.example.org:10.21428/7bb35c8e.75c0bd09</identifier>
+        <datestamp>2026-07-19</datestamp>
+        <setSpec>open_access</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/"
+                   xmlns:dc="http://purl.org/dc/elements/1.1/"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:title>The Relationship Between Glucagon-Like Peptide-1 and The Gut Microbiome</dc:title>
+          <dc:creator>SAGKAN-OZTURK, Aliye</dc:creator>
+          <dc:subject>GLP-1</dc:subject>
+          <dc:subject>enteroendocrine cells</dc:subject>
+          <dc:subject>microbiota</dc:subject>
+          <dc:subject>hypoglycemia</dc:subject>
+          <dc:subject>diabetes</dc:subject>
+          <dc:description>Glucagon-like peptide-1 (GLP-1) is an incretin hormone secreted by enteroendocrine L cells in the gut. The primary physiological role of GLP-1 is the regulation of energy metabolism through multiple mechanisms: it lowers blood glucose by enhancing insulin secretion and inhibiting glucagon release, slows gastric emptying, and reduces appetite. By integrating nutrient signals, gut hormone activity, and central nervous system inputs, GLP-1 helps maintain glucose homeostasis and contributes to overall energy balance. Due to these physiological characteristics, it is one of the most current targets in the treatment of obesity and type 2 diabetes and is widely used in clinical practice. Due to these physiological characteristics, the suitability of these peptides for hypoglycemia—making them a current and widely utilized clinical target in the treatment of obesity and type 2 diabetes—has led to numerous observational studies in individuals with diabetes during the intermittent fasting period of Ramadan. The gut microbiota is an important modulator in the regulation of endogenous GLP-1 secretion. Short-chain fatty acids, bile acid derivatives, and some metabolic products produced by gut bacteria can stimulate endogenous GLP-1 release by activating G protein-coupled receptors on enteroendocrine cells. On the other hand, the use of GLP-1 receptor agonists also leads to increases in some microbiota species. The aim of this review is to evaluate the interaction between the gut microbiota and the GLP-1 hormone and new potential treatment options.</dc:description>
+          <dc:publisher>Fizyoloji Medical Journal</dc:publisher>
+          <dc:date>2026-07-19</dc:date>
+          <dc:type>Review</dc:type>
+          <dc:format>application/pdf</dc:format>
+          <dc:identifier>https://doi.org/10.21428/7bb35c8e.75c0bd09</dc:identifier>
+          <dc:identifier>https://assets.pubpub.org/c7bb35c8e-cebe-41db-8c73-3cd10999c6a8/p75c0bd09-8840-469a-8c6c-c0470ee09307/udf18d973-a4c8-42d9-8eee-0d796860693b/V2-I2-0029-0036_Sagkan-Ozturk_Aliye-41784443911051.pdf</dc:identifier>
+          <dc:identifier>https://www.fizyoloji.net/pub/3o76hrga/</dc:identifier>
+          <dc:source>Fizyoloji Medical Journal, Vol. 2, No. 2, pp. 29-36, eISSN 3108-396X</dc:source>
+          <dc:language>en</dc:language>
+          <dc:rights>Creative Commons Attribution 4.0 International (CC BY 4.0)</dc:rights>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:repository.example.org:10.21428/7bb35c8e.90929d4b</identifier>
+        <datestamp>2026-07-19</datestamp>
+        <setSpec>open_access</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/"
+                   xmlns:dc="http://purl.org/dc/elements/1.1/"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:title>Intra-Atrial Conduction Time: Physiological Basis, Pathophysiological Mechanisms, and Clinical Implications</dc:title>
+          <dc:creator>AKSU, Ekrem</dc:creator>
+          <dc:subject>Intra-atrial conduction time</dc:subject>
+          <dc:subject>atrial electromechanical delay</dc:subject>
+          <dc:subject>atrial fibrillation</dc:subject>
+          <dc:subject>atrial fibrosis</dc:subject>
+          <dc:description>Intra-atrial conduction time is defined as the duration required for the electrical cardiac impulse, generated in the sinus node, to propagate throughout the atrial myocardium. It is considered one of the physiological parameters that indirectly reflects the structural and electrical functions of the atrium. Numerous pathophysiological processes may influence this interval. Atrial fibrosis, increased inflammation, and pressure or volume overload can slow atrial conduction, leading to prolongation of intra-atrial conduction time. Experimental and clinical studies have demonstrated that prolonged intra-atrial conduction time is associated with electrical dysfunctions such as the development of atrial fibrillation, as well as with mechanical atrial dysfunction.</dc:description>
+          <dc:publisher>Fizyoloji Medical Journal</dc:publisher>
+          <dc:date>2026-07-19</dc:date>
+          <dc:type>Review</dc:type>
+          <dc:format>application/pdf</dc:format>
+          <dc:identifier>https://doi.org/10.21428/7bb35c8e.90929d4b</dc:identifier>
+          <dc:identifier>https://assets.pubpub.org/c7bb35c8e-cebe-41db-8c73-3cd10999c6a8/p90929d4b-e84d-4e01-bf84-5108e7e1c98f/udf18d973-a4c8-42d9-8eee-0d796860693b/V2-I2-0021-0028_Aksu_Ekrem-11784443123529.pdf</dc:identifier>
+          <dc:identifier>https://www.fizyoloji.net/pub/zq5q6ls7/</dc:identifier>
+          <dc:source>Fizyoloji Medical Journal, Vol. 2, No. 2, pp. 21-28, eISSN 3108-396X</dc:source>
+          <dc:language>en</dc:language>
+          <dc:rights>Creative Commons Attribution 4.0 International (CC BY 4.0)</dc:rights>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:repository.example.org:10.21428/7bb35c8e.30cec86a</identifier>
+        <datestamp>2026-07-19</datestamp>
+        <setSpec>open_access</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/"
+                   xmlns:dc="http://purl.org/dc/elements/1.1/"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:title>Massive Macroscopic Hematuria Developing on a Background of Polyarteritis Nodosa: A Case Report</dc:title>
+          <dc:creator>ERTEK, Akif</dc:creator>
+          <dc:creator>DEMİRDÖĞEN, Oğuz</dc:creator>
+          <dc:creator>AYDIN, Fahri</dc:creator>
+          <dc:creator>ÖKTEM, Esen Saba</dc:creator>
+          <dc:creator>KURDAL, Volkan</dc:creator>
+          <dc:creator>POLAT, Özkan</dc:creator>
+          <dc:subject>Polyarteritis nodosa</dc:subject>
+          <dc:subject>hematuria</dc:subject>
+          <dc:subject>upper urinary tract diseases</dc:subject>
+          <dc:description>Macroscopic hematuria is one of the most common findings of urinary tract disease and is usually attributable to benign or malignant urological pathologies; however, systemic rheumatological diseases may rarely play a role in its etiology. A 31-year-old woman with no known systemic disease or medication use presented to the urology clinic with massive macroscopic hematuria. Contrast-enhanced computed tomography revealed decreased contrast enhancement of the right kidney together with findings consistent with hematoma in the pelvicalyceal system and ureter. At ureterorenoscopy, worm-like hematoma fragments were retrieved from the ureter, and a double-J (DJ) stent was placed because of hydronephrosis; no tumoral lesion was observed. Diagnostic angiography demonstrated aneurysmal vascular pathologies arising on a background of vasculitis. Following rheumatological evaluation, a presumptive diagnosis of PAN was made, treatment was initiated with corticosteroids at 1 mg/kg, and azathioprine was added; the patient was followed with a stable course. This case highlights that PAN may be a rare cause of macroscopic hematuria and underscores the importance of a multidisciplinary approach based on collaboration among urology, interventional radiology, and rheumatology. Particularly in young patients without risk factors, systemic vasculitides should be considered in the differential diagnosis.</dc:description>
+          <dc:publisher>Fizyoloji Medical Journal</dc:publisher>
+          <dc:date>2026-07-19</dc:date>
+          <dc:type>Case Report</dc:type>
+          <dc:format>application/pdf</dc:format>
+          <dc:identifier>https://doi.org/10.21428/7bb35c8e.30cec86a</dc:identifier>
+          <dc:identifier>https://assets.pubpub.org/c7bb35c8e-cebe-41db-8c73-3cd10999c6a8/p30cec86a-2804-46a4-b121-909e9ac69c6d/udf18d973-a4c8-42d9-8eee-0d796860693b/V2-I2-0037-0040_Ertek_Akif-21784444553981.pdf</dc:identifier>
+          <dc:identifier>https://www.fizyoloji.net/pub/0a7jwg2n/</dc:identifier>
+          <dc:source>Fizyoloji Medical Journal, Vol. 2, No. 2, pp. 37-40, eISSN 3108-396X</dc:source>
+          <dc:language>en</dc:language>
+          <dc:rights>Creative Commons Attribution 4.0 International (CC BY 4.0)</dc:rights>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:repository.example.org:10.21428/7bb35c8e.a4372df0</identifier>
+        <datestamp>2026-07-19</datestamp>
+        <setSpec>open_access</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/"
+                   xmlns:dc="http://purl.org/dc/elements/1.1/"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:title>Severe High-Gradient Aortic Stenosis in Pregnancy Due to a Bicuspid Aortic Valve</dc:title>
+          <dc:creator>GAZIBAYOVA, Gulchohra</dc:creator>
+          <dc:creator>CENGERI, Umran</dc:creator>
+          <dc:creator>OZ, Yunus</dc:creator>
+          <dc:creator>DURAN, Mustafa</dc:creator>
+          <dc:subject>Aortic stenosis</dc:subject>
+          <dc:subject>bicuspid aortic valve</dc:subject>
+          <dc:subject>pregnancy</dc:subject>
+          <dc:subject>pregnancy heart team</dc:subject>
+          <dc:subject>aortic valve replacement</dc:subject>
+          <dc:description>Although severe aortic stenosis (AS) is encountered infrequently during pregnancy, it can be life-threatening, and in women of childbearing age the dominant underlying cause is a bicuspid aortic valve. When the left ventricle must eject against a fixed outflow obstruction, the additional hemodynamic load of pregnancy can tip a previously stable patient into decompensation. We describe a 40-year-old woman, 23 weeks pregnant following in vitro fertilization, who carried a known bicuspid valve and a previously diagnosed cardiomyopathy for which she had fallen out of follow-up. Despite being free of symptoms, she was found on echocardiography to have severe high-gradient AS together with a preserved ejection fraction and concentric hypertrophy. The very high gradient and velocity satisfied intervention thresholds in the absence of symptoms. After review by a multidisciplinary Pregnancy Heart Team and a period of serial echocardiographic monitoring, she underwent cesarean delivery at 34 weeks, immediately followed in the same sitting by mechanical aortic valve replacement. Both procedures were uncomplicated for mother and neonate. For appropriately selected women, scheduling a preterm cesarean delivery and combining it with valve replacement in a single operation can deliver good results for both mother and child while sparing the fetus any exposure to cardiopulmonary bypass.</dc:description>
+          <dc:publisher>Fizyoloji Medical Journal</dc:publisher>
+          <dc:date>2026-07-19</dc:date>
+          <dc:type>Case Report</dc:type>
+          <dc:format>application/pdf</dc:format>
+          <dc:identifier>https://doi.org/10.21428/7bb35c8e.a4372df0</dc:identifier>
+          <dc:identifier>https://assets.pubpub.org/c7bb35c8e-cebe-41db-8c73-3cd10999c6a8/pa4372df0-036f-46a4-9898-cb26422e6b91/udf18d973-a4c8-42d9-8eee-0d796860693b/V2-I2-0041-0045_Gazibayova_Gulchohra-61784464668803.pdf</dc:identifier>
+          <dc:identifier>https://www.fizyoloji.net/pub/vmu3hn2a/</dc:identifier>
+          <dc:source>Fizyoloji Medical Journal, Vol. 2, No. 2, pp. 41-45, eISSN 3108-396X</dc:source>
+          <dc:language>en</dc:language>
+          <dc:rights>Creative Commons Attribution 4.0 International (CC BY 4.0)</dc:rights>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+  </ListRecords>
+</OAI-PMH>
